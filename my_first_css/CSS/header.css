@@ -1,0 +1,15 @@
+.article{
+    border: 10px solid black;
+    background-color: lightpink;
+    margin: 20px;
+    width: 500px;
+    box-shadow: 20px 20px 5px gray;
+
+}
+.header{
+    height: 1500px;
+    background-color: lightgreen;
+    background-image: url('../images/Screenshot\ \(55\).png');
+    background-repeat: no-repeat;
+    background-size: cover ;
+}

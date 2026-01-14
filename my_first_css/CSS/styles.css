@@ -1,0 +1,24 @@
+.blog{
+    background-color: lightpink;
+}
+h2{
+    text-decoration:underline ;
+}
+#second-blog{
+    background-color: lightblue;
+    /* display: none; */
+    /* visibility: hidden; */
+    
+}
+#minima{
+    color: red;
+    border: 4px solid purple;
+    /* padding: 50px; */
+    width: 50px;
+    height: 100px;
+    display: block;
+}
+li{
+    display: inline;
+}
+
